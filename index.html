@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Employee Manager Dashboard</h1>
+
+<div class="form-box">
+
+<input type="text" id="name" placeholder="Employee Name">
+<input type="number" id="salary" placeholder="Salary">
+<input type="text" id="department" placeholder="Department">
+
+<button onclick="addEmployee()">Add Employee</button>
+
+</div>
+
+
+<div class="buttons">
+
+<button onclick="showEmployees()">Show Employees</button>
+<button onclick="deleteLast()">Delete Last</button>
+<button onclick="deleteFirst()">Delete First</button>
+<button onclick="showAverage()">Average Salary</button>
+
+</div>
+
+
+<div class="buttons">
+
+<button onclick="showSalaries()">Map → Salaries</button>
+<button onclick="filterSalary()">Filter → Salary > 30000</button>
+<button onclick="totalSalary()">Reduce → Total Salary</button>
+<button onclick="sumRest()">Rest → Sum Salaries</button>
+
+</div>
+
+<div class="buttons">
+<button onclick="loadAPI()">Load API Employees</button>
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Salary</th>
+<th>Department</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+<div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
